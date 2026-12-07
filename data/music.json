@@ -41,6 +41,76 @@
       ]
     },
     {
+      "name": "release2",
+      "tracks": [
+        {
+          "title": "2001 - Fabitekk",
+          "file": "sound/release2/2001%20-%20Fabitekk.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "AINSI_BAS_LA_VIDA_HARDTEKK - bob pon",
+          "file": "sound/release2/AINSI_BAS_LA_VIDA_HARDTEKK%20-%20bob%20pon.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "Ba$$Frequenz - BäZze In Die FreSse - BaSsFrequenz [O▪️S▪️C]",
+          "file": "sound/release2/Ba%24%24Frequenz%20-%20Ba%CC%88Zze%20In%20Die%20FreSse%20-%20BaSsFrequenz%20%5BO%E2%96%AA%EF%B8%8FS%E2%96%AA%EF%B8%8FC%5D.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "dj technorch - biblex3 slowed - Skuf0406",
+          "file": "sound/release2/dj%20technorch%20-%20biblex3%20slowed%20-%20Skuf0406.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "Hardtekk - Rabenvater - z7leaks",
+          "file": "sound/release2/Hardtekk%20-%20Rabenvater%20-%20z7leaks.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "Resonanse Squad - Joining forces (slowed tik tok sound) - st4ckkk",
+          "file": "sound/release2/Resonanse%20Squad%20-%20Joining%20forces%20%28slowed%20tik%20tok%20sound%29%20-%20st4ckkk.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "TBK X Bassbilanz Schachter RMX - Bassbilanz",
+          "file": "sound/release2/TBK%20X%20Bassbilanz%20Schachter%20RMX%20-%20Bassbilanz.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "TBK x Bassbilanz U8 RMX - Bassbilanz",
+          "file": "sound/release2/TBK%20x%20Bassbilanz%20U8%20RMX%20-%20Bassbilanz.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "They Call Me Sonic - HardTekk - OLYMIXED",
+          "file": "sound/release2/They%20Call%20Me%20Sonic%20-%20HardTekk%20-%20OLYMIXED.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "ToneMira Low - dojuko",
+          "file": "sound/release2/ToneMira%20Low%20-%20dojuko.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "Worldwide Crisis (HARD VERSION) - JUST KEEP RUNNING",
+          "file": "sound/release2/Worldwide%20Crisis%20%28HARD%20VERSION%29%20-%20JUST%20KEEP%20RUNNING.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "x Schnapp(stoffis remix) - 𝗦𝗧𝗢𝗙𝗙 𝗜𝗦 𝗧𝗘𝗖𝗛𝗡𝗢 ᴰᴶ",
+          "file": "sound/release2/x%20Schnapp%28stoffis%20remix%29%20-%20%F0%9D%97%A6%F0%9D%97%A7%F0%9D%97%A2%F0%9D%97%99%F0%9D%97%99%20%F0%9D%97%9C%F0%9D%97%A6%20%F0%9D%97%A7%F0%9D%97%98%F0%9D%97%96%F0%9D%97%9B%F0%9D%97%A1%F0%9D%97%A2%20%E1%B4%B0%E1%B4%B6.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "Грустный реп (Hardstyle remix) - DXST",
+          "file": "sound/release2/%D0%93%D1%80%D1%83%D1%81%D1%82%D0%BD%D1%8B%D0%B8%CC%86%20%D1%80%D0%B5%D0%BF%20%28Hardstyle%20remix%29%20-%20DXST.mp3",
+          "format": "mp3"
+        }
+      ]
+    },
+    {
       "name": "Three Days Grace",
       "tracks": [
         {
