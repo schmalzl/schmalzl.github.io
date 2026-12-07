@@ -1,6 +1,46 @@
 {
   "artists": [
     {
+      "name": "release1",
+      "tracks": [
+        {
+          "title": "4eb - Self-Obsession (Kris'S Remix) - Kris'S",
+          "file": "sound/release1/4eb%20-%20Self-Obsession%20%28Kris%27S%20Remix%29%20-%20Kris%27S.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "DWBI (oh my little baby boy instrumental + tiktok verison) - logoff",
+          "file": "sound/release1/DWBI%20%28oh%20my%20little%20baby%20boy%20instrumental%20%2B%20tiktok%20verison%29%20-%20logoff.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "Goodbye Bass Boosted Sped up - IHML",
+          "file": "sound/release1/Goodbye%20Bass%20Boosted%20Sped%20up%20-%20IHML.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "high hopes speed up bass boost - X€L@",
+          "file": "sound/release1/high%20hopes%20speed%20up%20bass%20boost%20-%20X%E2%82%ACL%40.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "Let Me Hit It - Bass Boosted (modified) - Anas Mamlouk",
+          "file": "sound/release1/Let%20Me%20Hit%20It%20-%20Bass%20Boosted%20%28modified%29%20-%20Anas%20Mamlouk.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "Poster boy BassBoosted sped up - IHML",
+          "file": "sound/release1/Poster%20boy%20BassBoosted%20sped%20up%20-%20IHML.mp3",
+          "format": "mp3"
+        },
+        {
+          "title": "Рваные джинсы (Effed Up Jeans) remix - salem slut (nightcoresped up) - Z0M6IE5",
+          "file": "sound/release1/%D0%A0%D0%B2%D0%B0%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B6%D0%B8%D0%BD%D1%81%D1%8B%20%28Effed%20Up%20Jeans%29%20remix%20-%20salem%20slut%20%28nightcoresped%20up%29%20-%20Z0M6IE5.mp3",
+          "format": "mp3"
+        }
+      ]
+    },
+    {
       "name": "Three Days Grace",
       "tracks": [
         {
